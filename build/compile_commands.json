@@ -1,0 +1,32 @@
+[
+{
+  "directory": "C:/Users/21934/Desktop/机房预约系统/build",
+  "command": "D:\\app\\mingw2\\mingw64\\bin\\g++.exe  @CMakeFiles/main.dir/includes_CXX.rsp -g -o CMakeFiles\\main.dir\\机房预约系统.cpp.obj -c C:\\Users\\21934\\Desktop\\机房预约系统\\机房预约系统.cpp",
+  "file": "C:/Users/21934/Desktop/机房预约系统/机房预约系统.cpp",
+  "output": "CMakeFiles/main.dir/机房预约系统.cpp.obj"
+},
+{
+  "directory": "C:/Users/21934/Desktop/机房预约系统/build",
+  "command": "D:\\app\\mingw2\\mingw64\\bin\\g++.exe  @CMakeFiles/main.dir/includes_CXX.rsp -g -o CMakeFiles\\main.dir\\student.cpp.obj -c C:\\Users\\21934\\Desktop\\机房预约系统\\student.cpp",
+  "file": "C:/Users/21934/Desktop/机房预约系统/student.cpp",
+  "output": "CMakeFiles/main.dir/student.cpp.obj"
+},
+{
+  "directory": "C:/Users/21934/Desktop/机房预约系统/build",
+  "command": "D:\\app\\mingw2\\mingw64\\bin\\g++.exe  @CMakeFiles/main.dir/includes_CXX.rsp -g -o CMakeFiles\\main.dir\\teacher.cpp.obj -c C:\\Users\\21934\\Desktop\\机房预约系统\\teacher.cpp",
+  "file": "C:/Users/21934/Desktop/机房预约系统/teacher.cpp",
+  "output": "CMakeFiles/main.dir/teacher.cpp.obj"
+},
+{
+  "directory": "C:/Users/21934/Desktop/机房预约系统/build",
+  "command": "D:\\app\\mingw2\\mingw64\\bin\\g++.exe  @CMakeFiles/main.dir/includes_CXX.rsp -g -o CMakeFiles\\main.dir\\manager.cpp.obj -c C:\\Users\\21934\\Desktop\\机房预约系统\\manager.cpp",
+  "file": "C:/Users/21934/Desktop/机房预约系统/manager.cpp",
+  "output": "CMakeFiles/main.dir/manager.cpp.obj"
+},
+{
+  "directory": "C:/Users/21934/Desktop/机房预约系统/build",
+  "command": "D:\\app\\mingw2\\mingw64\\bin\\g++.exe  @CMakeFiles/main.dir/includes_CXX.rsp -g -o CMakeFiles\\main.dir\\orderFile.cpp.obj -c C:\\Users\\21934\\Desktop\\机房预约系统\\orderFile.cpp",
+  "file": "C:/Users/21934/Desktop/机房预约系统/orderFile.cpp",
+  "output": "CMakeFiles/main.dir/orderFile.cpp.obj"
+}
+]
